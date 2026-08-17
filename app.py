@@ -1,5 +1,8 @@
 from pathlib import Path
 import traceback
+from dotenv import load_dotenv
+
+load_dotenv()
 
 import uvicorn
 from fastapi import FastAPI, Request
