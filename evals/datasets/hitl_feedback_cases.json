@@ -1,0 +1,20 @@
+[
+  {
+    "approved": false,
+    "human_feedback": "Change Day 2 to focus on indoor museums because of heavy rain.",
+    "expected_keyword": "museum",
+    "user_query": "3-day Paris itinerary"
+  },
+  {
+    "approved": false,
+    "human_feedback": "Reduce the total budget estimate and switch to low-cost hostels.",
+    "expected_keyword": "hostel",
+    "user_query": "5-day trip to Berlin"
+  },
+  {
+    "approved": true,
+    "human_feedback": "",
+    "expected_keyword": "",
+    "user_query": "4-day trip to Rome"
+  }
+]

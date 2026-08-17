@@ -1,0 +1,27 @@
+[
+  {
+    "query": "Cheap hotels in Goa for 3 nights",
+    "expected_agents": ["hotel_agent", "budget_agent", "itinerary_agent"],
+    "must_not_include": ["flight_agent", "weather_agent"]
+  },
+  {
+    "query": "What's the weather like in Tokyo in December?",
+    "expected_agents": ["weather_agent", "itinerary_agent"],
+    "must_not_include": ["flight_agent", "hotel_agent", "budget_agent"]
+  },
+  {
+    "query": "Find flights from London to New York next Friday",
+    "expected_agents": ["flight_agent", "itinerary_agent"],
+    "must_not_include": ["hotel_agent", "weather_agent", "budget_agent"]
+  },
+  {
+    "query": "Plan a full 7-day Europe trip from Mumbai with budget $3000",
+    "expected_agents": ["flight_agent", "hotel_agent", "weather_agent", "budget_agent", "itinerary_agent"],
+    "must_not_include": []
+  },
+  {
+    "query": "Is a $500 total budget realistic for a weekend in Paris including flights?",
+    "expected_agents": ["flight_agent", "budget_agent", "itinerary_agent"],
+    "must_not_include": ["hotel_agent", "weather_agent"]
+  }
+]

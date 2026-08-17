@@ -390,9 +390,7 @@ def hotel_agent(state: TravelState):
                 content="Hotel information processed."
             )
         ],
-        "llm_calls": (
-            state.get("llm_calls", 0) + 1
-        ),
+        "llm_calls": state.get("llm_calls", 0),
     }
 
 
@@ -442,6 +440,7 @@ Forecast:
                 content="Weather information processed."
             )
         ],
+        "llm_calls": state.get("llm_calls", 0) + 1,
     }
 
 
